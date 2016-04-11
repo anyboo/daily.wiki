@@ -62,5 +62,5 @@ Question:
 error C4996: 'write': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _write. See online help for details.
 1>          c:\program files (x86)\microsoft visual studio 12.0\vc\include\io.h(342) : see declaration of 'write'
 ```
-add _CRT_NONSTDC_NO_WARNING on preprocessor definitions tab
+add _CRT_SECURE_NO_WARNINGS on preprocessor definitions tab
 *  libprotocol依赖库编译
