@@ -1,0 +1,1 @@
+### Use AppVeyor to build project automatically
